@@ -5,3 +5,6 @@ We are running on Debian jessie.
 The app runs as user `sudohumans` and listens locally on port 5000.
 
 There is an init script at `/etc/init.d/sudo-humans`, which starts the app using something called `psy`.
+
+# Deploying code changes
+...?
