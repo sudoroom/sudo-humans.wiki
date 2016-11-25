@@ -3,7 +3,7 @@ This page has some collected information about how the app runs in production. O
 # Environment
 We are running on Debian jessie.
 
-There is an init script at `/etc/init.d/sudo-humans`, which starts the app using something called `psy`.
+There is an init script at `/etc/init.d/sudo-humans`, which starts the app using [psy](https://github.com/substack/psy).
 
 ## Privilege Separation
 _At the moment, this section is aspirational. This note will be removed when the changes implementing privilege separation have gone live._
